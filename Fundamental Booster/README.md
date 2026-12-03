@@ -82,9 +82,9 @@ The goal is to demonstrate **fundamental-to-intermediate Excel skills** through 
 ## 🏗️ Project Structure
 
 ```
-📦 project-1/
+📦 Fundamentals Booster/
 │
-├── 📄 pr-1.xlsx   ← Main Excel workbook (entry point)
+├── 📄Fundamentals Booster.xlsx   ← Main Excel workbook (entry point)
 │      ├── 🧑‍🎓 Students
 │      ├── 💰 Sales
 │      └── 🧑‍💼 Employees
